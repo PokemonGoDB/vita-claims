@@ -1,6 +1,6 @@
 # PS Vita translation claims
 
-Claims open when the first titles are listed. Applications and corrections are welcome now.
+Claims are open. Check for unlisted projects and releases before starting a translation.
 
 Check [titles.json](titles.json) for listed games and [claims.json](claims.json) for active projects.
 Open an issue for missing games, corrections or third-party patch reports.
@@ -8,7 +8,9 @@ Open an issue for missing games, corrections or third-party patch reports.
 ## In progress
 
 <!-- board:start -->
-_Catalog pending. No games are available to claim yet._
+_No active claims._
+
+Of the 565 games on the list: 489 have no English patch recorded, 25 only an unfinished one, 50 a complete English patch, and 1 are already in English.
 <!-- board:end -->
 
 ## Using it
@@ -38,7 +40,11 @@ original body. Editing or reopening a request will not apply it again. The CLI p
 up to about two minutes. Check that link before retrying.
 A preview that would require review closes automatically. Submit without `--dry-run` to request review.
 Exit codes are 0 for accepted, 1 for taken,
-3 for review, 70 for errors or rejection and 75 for pending.
+3 for review, 70 for errors or rejection and 75 for pending. Try a preview without publishing changes:
+
+```bash
+python3 claim.py --dry-run claim "Amatsutsumi"
+```
 
 - Claim, refresh, pause and drop your own projects. Use plain text notes. Shared claims
   (`--anyway`), links in notes and more than ten current claims by default need review.
